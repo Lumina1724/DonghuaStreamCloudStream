@@ -1,0 +1,21 @@
+[
+  {
+    "fileHash": "sha256-049d96ba513a4115c04a1ceab8868931c8ca5104712458ca37f79348d4254277",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/Lumina1724/DonghuaStreamCloudStream",
+    "fileSize": 15758,
+    "status": 3,
+    "language": "en",
+    "authors": [
+      "Lumina1724"
+    ],
+    "tvTypes": [
+      "Anime"
+    ],
+    "version": 1,
+    "internalName": "DonghuaStream",
+    "description": "Catálogo de DonghuaStream, episodios y servidores públicos (experimental).",
+    "url": "https://raw.githubusercontent.com/Lumina1724/DonghuaStreamCloudStream/builds/DonghuaStream.cs3",
+    "name": "DonghuaStream"
+  }
+]
