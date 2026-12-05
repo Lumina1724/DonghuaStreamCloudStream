@@ -1,0 +1,6 @@
+{
+  "name": "DonghuaStream CloudStream (experimental)",
+  "description": "Catálogo y servidores públicos de DonghuaStream",
+  "manifestVersion": 1,
+  "pluginLists": ["https://raw.githubusercontent.com/Lumina1724/DonghuaStreamCloudStream/builds/plugins.json"]
+}
